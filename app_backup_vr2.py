@@ -109,7 +109,6 @@ SHIVA_WEEKLY_THEMES = {
 if is_ashtami:
     durga_theme = "#FF0000"
     shiva_theme = "#FFFFFF"
-}
 
 def india_now():
     # Always calculate the current time in India, independent of the server/GMT timezone.

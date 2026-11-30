@@ -85,7 +85,6 @@ START_BALANCE = 10000000000001.00
 # Thursday yellow | Friday silver | Saturday bright blue |
 # Sunday maroon/orange
 # ============================================================
-WEEKDAY_THEMES = {
 DURGA_WEEKLY_THEMES = {
     "Monday": "#DC143C",
     "Tuesday": "#FF0000",

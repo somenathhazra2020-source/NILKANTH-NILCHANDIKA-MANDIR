@@ -37,8 +37,9 @@ st.set_page_config(
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(BASE_DIR, "mandir.db")  # retained only for legacy compatibility; cloud persistence uses PostgreSQL
-MAA_IMAGE = os.path.join(BASE_DIR, "durga_mandir.png")
-GANESH_IMAGE = os.path.join(BASE_DIR, "ganesh_mandir.jpg")
+MAA_IMAGE = os.path.join(BASE_DIR, "wallpaper.png")
+GANESH_IMAGE = os.path.join(BASE_DIR, "GANESHA.jpg")
+SHIVA_IMAGE = os.path.join(BASE_DIR, "SHIVA.jpg")
 
 # Public-domain/CC0-friendly devotional audio sources. The browser streams these only
 # when the devotee explicitly presses the corresponding control.

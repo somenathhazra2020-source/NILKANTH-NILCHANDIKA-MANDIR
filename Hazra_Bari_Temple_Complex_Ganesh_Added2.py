@@ -1779,6 +1779,14 @@ def mantra_sadhana_feature():
     conn=db(); conn.execute("INSERT OR IGNORE INTO mantra_sadhana(email) VALUES(?)",(st.session_state.email,)); conn.commit()
     row=conn.execute("SELECT * FROM mantra_sadhana WHERE email=?",(st.session_state.email,)).fetchone(); conn.close()
     mantra="ॐ दुं दुर्गायै नमः"
+    mantra="ॐ नमः शिवाय"
+    mantra="ॐ गं गणपतये नमः"
+    mantra="या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता। नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥"
+    mantra="ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय माऽमृतात्॥"
+    mantra="ॐ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥"
+    mantra="सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके। शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तुते॥"   
+    mantra="ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि। तन्नो रुद्रः प्रचोदयात्॥"
+    mantra="ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्ती प्रचोदयात्॥"
     st.markdown(f"<div class='card' style='text-align:center;background:linear-gradient(145deg,#fff8e7,#fffdf8)'><div style='font-size:34px'>🌺</div><div style='font-size:23px;font-weight:900;color:#7b0c16'>{mantra}</div><div class='small-muted'>Chant count: <b>{row['count']:,}</b></div></div>",unsafe_allow_html=True)
     cols=st.columns([1,1,1])
     with cols[0]:
